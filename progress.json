@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:22:49.641Z",
+  "generated_at": "2026-12-03T10:25:20.453Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -85,6 +85,19 @@
       "path": "intuition/how-wrong-how-wrong-is-the-forecast",
       "first_solved_at": "2026-12-03T10:22:48.895Z",
       "last_pushed_at": "2026-12-03T10:22:48.895Z",
+      "language": "python",
+      "lines": 5
+    },
+    "intuition:line-of-best-fit": {
+      "kind": "intuition",
+      "id": "line-of-best-fit",
+      "title": "Through the cloud",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/line-of-best-fit",
+      "path": "intuition/line-of-best-fit-through-the-cloud",
+      "first_solved_at": "2026-12-03T10:25:19.744Z",
+      "last_pushed_at": "2026-12-03T10:25:19.744Z",
       "language": "python",
       "lines": 5
     }
